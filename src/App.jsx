@@ -4,19 +4,27 @@ import UseEffectExercise from "./pages/UseEffectExercise";
 import UseRefClass from "./pages/UseRefClass";
 import UseStateExercise from "./pages/UseStateExercise";
 import UseMemoClass from "./pages/UseMemoClass";
-import { UserStorage } from "./context/UserContext";
+import { UserContext, UserStorage } from "./context/UserContext";
 import UseContextClass from "./pages/UseContextClass";
+import { GlobalStorage } from "./context/GlobalContext";
+import ProductList from "./components/ProductList";
 
 function App() {
   return (
-    <UserStorage>
+    <>
       {/* <UseStateExercise /> */}
       {/* <UseEffectClass /> */}
       {/* <UseEffectExercise /> */}
       {/* <UseRefClass /> */}
       {/* <UseMemoClass /> */}
-      <UseContextClass />
-    </UserStorage>
+      {/* <UserStorage>
+        <UseContextClass />
+      </UserStorage> */}
+
+      <GlobalStorage>
+        <ProductList />
+      </GlobalStorage>
+    </>
   );
 }
 
